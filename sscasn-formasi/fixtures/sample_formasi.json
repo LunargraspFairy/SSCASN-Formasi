@@ -1,0 +1,117 @@
+{
+  "source_status": "synthetic-fixture-v1 (live SSCASN API https://api-rekrutmen.bkn.go.id mengembalikan HTTP 403 bot access not allowed pada 2026-12-02)",
+  "pages": [
+    {
+      "meta": {
+        "page": 1,
+        "has_more": true,
+        "next_cursor": "page-2-cursor",
+        "total_records": 7
+      },
+      "data": [
+        {
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "instansi": "Badan Kepegawaian Negara",
+          "pendidikan": [
+            "S-1 Teknik Informatika",
+            "S-1 Sistem Informasi",
+            "S-1 Ilmu Komputer"
+          ],
+          "lokasi": "Kedeputian Bidang Sistem Informasi Kepegawaian - Jakarta Timur",
+          "kebutuhan": 4,
+          "id_formasi": "FRM-2026-001",
+          "url_detail": "https://sscasn.bkn.go.id/daftar-formasi/?id=FRM-2026-001"
+        },
+        {
+          "jabatan": "Analis Sumber Daya Manusia Aparatur Ahli Pertama",
+          "instansi": "Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi",
+          "pendidikan": [
+            "S-1 Administrasi Publik",
+            "S-1 Manajemen"
+          ],
+          "lokasi": "Deputi Bidang SDM Aparatur - Jakarta Selatan",
+          "kebutuhan": 3,
+          "id_formasi": "FRM-2026-002",
+          "url_detail": "https://sscasn.bkn.go.id/daftar-formasi/?id=FRM-2026-002"
+        },
+        {
+          "jabatan": "Pranata Komputer Terampil",
+          "instansi": "Kementerian Keuangan",
+          "pendidikan": [
+            "D-III Teknik Informatika",
+            "D-III Manajemen Informatika"
+          ],
+          "lokasi": "Direktorat Jenderal Pajak - Kanwil DJP Jakarta Khusus",
+          "kebutuhan": 6,
+          "id_formasi": "FRM-2026-003",
+          "url_detail": "https://sscasn.bkn.go.id/daftar-formasi/?id=FRM-2026-003"
+        }
+      ]
+    },
+    {
+      "meta": {
+        "page": 2,
+        "has_more": true,
+        "next_cursor": "page-3-cursor",
+        "total_records": 7
+      },
+      "data": [
+        {
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "instansi": "Kementerian Kesehatan",
+          "pendidikan": [
+            "S-1 Teknik Informatika",
+            "S-1 Rekayasa Perangkat Lunak"
+          ],
+          "lokasi": "Pusat Data dan Teknologi Informasi - Jakarta Selatan",
+          "kebutuhan": 2,
+          "id_formasi": "FRM-2026-004",
+          "url_detail": "https://sscasn.bkn.go.id/daftar-formasi/?id=FRM-2026-004"
+        },
+        {
+          "jabatan": "Auditor Ahli Pertama",
+          "instansi": "Badan Pengawasan Keuangan dan Pembangunan",
+          "pendidikan": null,
+          "lokasi": "Perwakilan BPKP Provinsi Jawa Barat - Bandung",
+          "kebutuhan": 5,
+          "id_formasi": "FRM-2026-005",
+          "url_detail": null
+        }
+      ]
+    },
+    {
+      "meta": {
+        "page": 3,
+        "has_more": false,
+        "next_cursor": null,
+        "total_records": 7
+      },
+      "data": [
+        {
+          "jabatan": "Pranata Komputer Ahli Pertama",
+          "instansi": "Badan Pusat Statistik",
+          "pendidikan": [
+            "S-1 Teknik Informatika",
+            "D-IV Komputasi Statistik"
+          ],
+          "lokasi": null,
+          "kebutuhan": null,
+          "id_formasi": "FRM-2026-006",
+          "url_detail": "https://sscasn.bkn.go.id/daftar-formasi/?id=FRM-2026-006"
+        },
+        {
+          "jabatan": "Pengembang Teknologi Pembelajaran Ahli Pertama",
+          "instansi": "Kementerian Pendidikan Dasar dan Menengah",
+          "pendidikan": [
+            "S-1 Teknologi Pendidikan",
+            "S-1   Teknik Informatika"
+          ],
+          "lokasi": "Balai Pengembangan Media Pendidikan - Yogyakarta",
+          "kebutuhan": 1,
+          "id_formasi": "FRM-2026-007",
+          "url_detail": "https://sscasn.bkn.go.id/daftar-formasi/?id=FRM-2026-007"
+        }
+      ]
+    }
+  ]
+}
